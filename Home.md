@@ -1,3 +1,5 @@
+_**THIS IS DISCONTINUED.  I would recommend switching to https://github.com/mozilla-iot/thing-url-adapter.**_
+
 Welcome to the ESP-adapter wiki!
 
 Adapter for use in conjunction with any device that can process and serve json data over the internet, and the IOT gateway from https://github.com/mozilla-iot.  Original code from the http-on-off-adapter (https://github.com/mozilla-iot/http-on-off-adapter).
